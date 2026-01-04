@@ -1,0 +1,48 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #760f69;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: rgba(219, 216, 216, 0.785);
+}
+
+form, #resultats {
+    background: white;
+    max-width: 350px;
+    margin: 15px auto;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+fieldset {
+    margin: 10px 0;
+}
+
+button {
+    width: 100%;
+    padding: 8px;
+    cursor: pointer;
+    background-color: #28a745; /* vert */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #218838; /* vert plus foncé au survol */
+}
+
+
+#erreur {
+    color: red;
+    font-weight: bold;
+}

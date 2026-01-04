@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculatrice JS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Calculatrice js</h1>
+
+<form id="calcForm">
+
+    <label>
+        Nombre 1 :
+        <input type="number" id="num1" required>
+    </label>
+
+    <label>
+        Nombre 2 :
+        <input type="number" id="num2" required>
+    </label>
+
+    <fieldset>
+        <legend>Choisir les opérations :</legend>
+
+        <label><input type="checkbox" value="add"> Somme</label>
+        <label><input type="checkbox" value="sub"> Différence</label>
+        <label><input type="checkbox" value="mul"> Produit</label>
+        <label><input type="checkbox" value="div"> Quotient</label>
+    </fieldset>
+
+    <button type="submit">Calculer</button>
+</form>
+
+<div id="resultats">
+    <p id="somme"></p>
+    <p id="difference"></p>
+    <p id="produit"></p>
+    <p id="quotient"></p>
+    <p id="erreur"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
